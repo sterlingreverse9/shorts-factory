@@ -2,15 +2,20 @@ set -e
 sudo apt-get update
 sudo apt-get install -y ffmpeg fonts-dejavu-core
 pip install pillow
-B=https://zapier-dev-files.s3.amazonaws.com/cli-platform/20812
+B=https://zapier-dev-files.s3.amazonaws.com/cli-platform/20813
 g(){ curl -fsSL -o a$1.mp3 "$B/$2"; }
-g 1 'qQLylVPbV8yGX0zz2WL3SEQTd-I2nG9Xet35AJyh9YIKx0JfDMxB3keH-wRjjUzgISjgiPCFOMWs8KZs6yM6cmSy2vCTnSyP0eBAAs_8YuhIFNCmpO6n9eIJbvJ4EuKDb2DAaoxMGpRVOnmoLTLxb9JQWIgv4q-3fo3ZHyYL44I'
-g 2 'ZN2z_fkE3mS9XVZ9yG9RIQSQv9PQRrmWglHSvefRSj7UecQL7_Q46cig7fhFq8iSK0gXl8QEPEu352kw8BP8ozU1WBd0U4ueDGmwtE3-UlRo--ZoJyGbKgXiE2mSpzeUL1TcEjPFyMfzgltY_uPU62GeW87qRsl7bLlsW8yDlAU'
-g 3 'Jrqg127T4bU8Uc0y5ueLpWVKb4C80_g3jp5kc3zMwuewqUdi8YbGsG79oHwt82nG3lXyHAMqSFI_6O7oMGA6SUW8PSjMka-Wjvga7EXShb06ccknicIPN1e7u5bFT5iIIRiLLdB4GBNxqLypeVEcJnxG8UUC15k5h_xam0LJex0'
-g 4 '-XFusAWdXwjHxbfuYV3SLJnvZgfqQYeEwZT2oYlttWtOhbBgYoA2TJmNQShoO752dP5kRjvYcW_ReG78THQz6BQQ155oqZna1SihDvUCmJahs0lOQc-bn34OdagCWiDxa4RhoTX2uObO8XgUtYzwf5jbT7f78epzyNqLXKP12eA'
-g 5 'o8Gw9Q62HIM84ILUoRUbvonsP7PQWpznHv8nRYyTyi_WtK2WQgdLvNLxtEu3mmf9A65a5RAiHNdnThOLh254SRYX6ro-8IORM2D4akQAPseujAx8M-xHRVl9QwxBWvb_z5BHmb26Jaj2nJDmMEtGQTwO-91emkaDQtxQqqvUgDc'
-g 6 'BAHeqjqZB6k21YkKoBrhm2g9cng-EQfd8O-MJMoAD3jbkwJwCEKTH-e9lhQlqLqK6zARg-nTJZB_Ycm9wisjdJgXfndIfb98OKmFSAINKK4YkUteDSMHYKJzdR9-op8evUDnTLh4c7QV-VWP5KrRI7Dxqk_N2VHBoVjHvmmZ5m0'
-g 7 'RC1J8CXkew4NSNAIfvPn7CHyThjqGmLwd0uoTX9gkJnca_dJPFAtwMlUT86Tc933r5MBCEB7r8G7gpfV_MASoHd_FK48kjqXf5Q2Jqk4wTzWbO0-97OnFWlVfO1fn7ZcHo5cqj9YC_yFXOF9rOREr_AvZPxLQ94IsflPi387Uks'
-g 8 'ncwpSmbJ6aVWBMjznlqjA9TrpuclEUksEaQHjtQRYi0quCOP6QqEh-usnds9-IxZHMyUrRQYmVENvz8RZSou6Kr2T1Y4Jda9_1Wk9XgCXCc2Dl9-ZnO6UbT5isAN74q-5936WelgRhs4VPrBH-WM8Clri8mskyZHsokW9OR0ohI'
-python voice.py
+g 1 'u-ZlcKQHse7w9oYYGrrhX8tlXigMsRZlFkDc-8U_V_tFs3HR0rpXYvH8eI4dR_wO-BuWWM7UHF1giFBauNQDONYzYmS7i1fc1VvBOALhd8OpaA_2SIUM31ZVySpC3vQTqK5-NyIPEAnB_ezsJPb-EcflxjwpJL1d0iLzWzRTX8I'
+g 2 'Zldk-fdiwqNwU67gcoy4Lv3xRvrXNpqw_9AtibGtound_OZs3jAQXCJvvmcGIsj_WExecdIh2v5sMXcvTC-5enoRpT3XyWjklQMUyu5orV8rmCiYqAifLK0gzQgstydW0IGugUETAu9Tiz26aildkySvWN0BidZQOCt3j2_61JU'
+g 3 '6MKFZGqyRWyqqsEzzxQ_28fvuunJFJyxM52GJKk5mzKQKhDG520RiDWBT1UsciIfNlrRxb7ciNG1G_rp_3qqrKbRbtMNrLc9mbubxyXn_MqS5fhQj_5sKvVqw80uYnj80NF-4KtWkmEZgFm3--uFdxPt9qhDPCkWoh3oAj-gRaI'
+g 4 'cUFRITw3Cd9k6JUrwbD3s_Bp7PRZofUmuTSVCN38b_a4VVhAW3D_jXlaHdqbdcCRd5CTIwWP5qXLstCyLXX9aosjSttzuPNihvGgVdTeb17XWAsxFdzS8GsKPGukz6_9LVQOYkfdS_1kGj4Pu6SuQw_wt5AUGImEqSFqtKgyWYQ'
+g 5 '7byrmSX1aS5mUvAyynO-FpaEzP1tPXC3zqrO80s9MAA5QBn1uRJeFdYn_zHd7YnZuFltQPKjyETOFzfE1f5Tdi-DSUMfMp2OGuodRBGng8CnD79wwdRn1l90SylKBfaFm2W5etfSsEUeR7R-BuPM981u7L8-kqZbvGWm7KP5vtE'
+g 6 'NGsO6i4vvX5OQm4Xvpj3xZ5B2CnWgpLg_WwAlCuLBNVIN7QFTPsq4I65P9rK0KtuK0RmadQ7cYOduwZU9602VLD7JLZn_Or0L7mtbFKP0dtr8V0Z3mLa-CgigD0QwAvh1snBPLqe2RX0Rfu_i1qZg9F-jVgeAEtBAu7uG9vvjNY'
+g 7 'OQWs8QYW-UIaw9XBW0FoykHtXytnewpMYM6evrI0GwK-8L8waMi5elZLVBhQOzUkw_Jjb-gNvxK7Zi44xLLO4jgyXVPl_MxNUYF5Pk4ezZdsJ1GUQXQMgBDj0LOAyrp8rSLSJR6z00XVoL4dU5iXWFMEgubzSImKvn-4WGzEoMc'
+# line 7 holds both halves of the question; split it for the last two scenes
+ffmpeg -y -loglevel error -i a7.mp3 -af silencedetect=noise=-35dB:d=0.25 -f null - 2> s.txt || true
+T=$(grep -o 'silence_end: [0-9.]*' s.txt | awk '$2>1.2{print $2; exit}')
+T=${T:-2.4}
+ffmpeg -y -loglevel error -i a7.mp3 -ss "$T" a8.mp3
+ffmpeg -y -loglevel error -i a7.mp3 -t "$T" h.mp3 && mv h.mp3 a7.mp3
+python mirror.py
 gh release create "v$GITHUB_RUN_NUMBER" short.mp4 sheet.jpg --title "Short $GITHUB_RUN_NUMBER" --notes "Auto render 2D"
